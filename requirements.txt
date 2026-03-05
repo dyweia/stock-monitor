@@ -1,0 +1,5 @@
+flask>=3.0
+akshare>=1.14
+apscheduler>=3.10
+requests>=2.31
+plyer>=2.1
